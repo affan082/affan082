@@ -9,7 +9,7 @@
 
 ## 🔗 Links
 - Portfolio: https://affan-portfolio-08.vercel.app/
-- LinkedIn: https://linkedin.com/in/affan-amin-823189383
+- LinkedIn: https://www.linkedin.com/in/affan-amin08
 
 <!--
 **affan082/affan082** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
